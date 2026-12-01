@@ -103,7 +103,7 @@ From the project root, launch Jupyter and open `notebooks/ML_Capstone_Project.ip
 
 ## Submission links
 - **Google Colab notebook:** https://colab.research.google.com/drive/1nEwJd3nYxjPEmps8ctKvX-6g--mdGIGX?usp=sharing
-- **GitHub repository:** https://github.com/whydhlmy58-dot/ML-Capstone-Project-Final
+- **GitHub repository:** https://github.com/whydhlmy58-dot/ML-Capstone-Project-2026
 - **Dataset source:** https://www.kaggle.com/datasets/saidnizam/messy-e-commerce-dataset/data?hl=ar-EG
 
 Before submission, set Colab access to **Anyone with the link — Viewer** (or explicitly grant the grading team access), then test the link in a private/incognito browser window. The local package cannot verify Google's sharing permissions.
