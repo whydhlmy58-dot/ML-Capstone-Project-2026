@@ -102,7 +102,7 @@ pip install pandas numpy scikit-learn matplotlib seaborn jupyter
 From the project root, launch Jupyter and open `notebooks/ML_Capstone_Project.ipynb`.
 
 ## Submission links
-- **Google Colab notebook:** https://colab.research.google.com/drive/1nEwJd3nYxjPEmps8ctKvX-6g--mdGIGX?usp=sharing
+- **Google Colab notebook:** https://colab.research.google.com/drive/1qNBef9UFGzIRWQ-iZqeDOFcNsdRZg2_P?usp=sharing
 - **GitHub repository:** https://github.com/whydhlmy58-dot/ML-Capstone-Project-2026
 - **Dataset source:** https://www.kaggle.com/datasets/saidnizam/messy-e-commerce-dataset/data?hl=ar-EG
 
